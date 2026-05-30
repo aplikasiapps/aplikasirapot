@@ -1,0 +1,36 @@
+:root {
+    --emerald: #046A38;
+    --gold: #D4AF37;
+    --light-bg: #F8F9FA;
+}
+
+body {
+    background-color: var(--light-bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bg-emerald {
+    background-color: var(--emerald) !important;
+}
+
+.text-gold {
+    color: var(--gold) !important;
+}
+
+.btn-emerald {
+    background-color: var(--emerald);
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-emerald:hover {
+    background-color: var(--gold);
+    color: var(--emerald);
+}
+
+.card {
+    transition: transform 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
